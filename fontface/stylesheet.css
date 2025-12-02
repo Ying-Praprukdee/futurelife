@@ -1,0 +1,39 @@
+@font-face {
+    font-family: 'DL Ducklabc';
+    src: url('DLDucklabc-Bold.eot');
+    src: url('DLDucklabc-Bold.eot?#iefix') format('embedded-opentype'),
+        url('DLDucklabc-Bold.woff2') format('woff2'),
+        url('DLDucklabc-Bold.woff') format('woff'),
+        url('DLDucklabc-Bold.ttf') format('truetype'),
+        url('DLDucklabc-Bold.svg#DLDucklabc-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DL Ducklabc';
+    src: url('DLDucklabc-Regular.eot');
+    src: url('DLDucklabc-Regular.eot?#iefix') format('embedded-opentype'),
+        url('DLDucklabc-Regular.woff2') format('woff2'),
+        url('DLDucklabc-Regular.woff') format('woff'),
+        url('DLDucklabc-Regular.ttf') format('truetype'),
+        url('DLDucklabc-Regular.svg#DLDucklabc-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DL Ducklabc';
+    src: url('DLDucklabc-Light.eot');
+    src: url('DLDucklabc-Light.eot?#iefix') format('embedded-opentype'),
+        url('DLDucklabc-Light.woff2') format('woff2'),
+        url('DLDucklabc-Light.woff') format('woff'),
+        url('DLDucklabc-Light.ttf') format('truetype'),
+        url('DLDucklabc-Light.svg#DLDucklabc-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+

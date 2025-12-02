@@ -1,0 +1,225 @@
+.bodyabout {
+    background-color: rgb(229, 252, 255);
+
+}
+
+.bodydwhite {
+    background-color: white;
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+    height: 570px;
+}
+
+
+
+.aboutus {
+    text-align: center;
+    font-size: 30px;
+    color: #83D9FE;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    font-family: 'DL Ducklabc';
+    font-weight: bold;
+}
+
+.txt1 {
+    text-align: justify;
+    line-height: 30px;
+    font-size: 21px;
+    font-family: 'DL Ducklabc';
+
+}
+
+.txt2 {
+    text-align: justify;
+    line-height: 30px;
+    font-size: 21px;
+    font-family: 'DL Ducklabc';
+
+}
+
+.txtmap {
+   padding-top: 50px;
+   font-size: 21px;
+   font-family: 'DL Ducklabc';
+   font-weight: bold;
+}
+
+.firstline {
+    margin-bottom: 20px;
+}
+
+
+/* // Small devices (landscape phones, less than 768px) */
+@media (min-width: 300px) { 
+    .bodyabout {
+        background-color: #FFC9C9;
+    }
+    
+    .bodydwhite {
+        background-color: white;
+        margin-left: 20px;
+        margin-top: 20px;
+        margin-bottom: 0px;
+        padding: 20px;
+        height: 1050px;
+    }
+    .txt1 {
+        text-align: justify;
+        line-height: 30px;
+        font-size: 14px;
+        font-family: 'DL Ducklabc';
+    
+    }
+    
+    .txt2 {
+        text-align: justify;
+        line-height: 30px;
+        font-size: 14px;
+        font-family: 'DL Ducklabc';
+        padding-top: 20px;
+    
+    }
+
+    .map img {
+        width: 280px;
+        height: 230px;
+    }
+
+    .map {
+        text-align: justify;
+            line-height: 30px;
+            font-size: 14px;
+            font-family: 'DL Ducklabc';
+    }
+    .maptext {
+        font-family: 'DL Ducklabc';
+        font-weight: bold;
+        padding-top: 50px;
+    }
+}
+
+/* // Medium devices (tablets, less than 992px) */
+@media (min-width: 431px) { 
+.bodyabout {
+    background-color: #FEFAEA;
+}
+
+.bodydwhite {
+    background-color: white;
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+    padding: 20px;
+    height: 800px;
+}
+
+.footer{
+    height: 124px;
+    background-color: #83D9FE;
+    text-align: center;
+    color: white;
+    
+    
+}
+.txt1 {
+    text-align: justify;
+    line-height: 30px;
+    font-size: 21px;
+    font-family: 'DL Ducklabc';
+
+}
+.txt2 {
+    text-align: justify;
+    line-height: 30px;
+    font-size: 21px;
+    font-family: 'DL Ducklabc';
+    padding-top: 80px;
+
+}
+
+.map {
+    text-align: justify;
+        line-height: 30px;
+        font-size: 14px;
+        font-family: 'DL Ducklabc';
+}
+
+.map img{
+    width: 420px;
+    height: 300px;
+}
+.maptext {
+    font-family: 'DL Ducklabc';
+    font-weight: bold;
+    padding-top: 50px;
+}
+
+
+ /* Large devices (desktops, 992px and up) */
+ @media (min-width: 1024px) { 
+    .bodyabout {
+        background-color: rgb(229, 252, 255);
+    
+    }
+    
+    .bodydwhite {
+        background-color: white;
+        margin-left: 20px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        padding: 20px;
+        height: 570px;
+    }
+    
+    .aboutus {
+        text-align: center;
+        font-size: 30px;
+        color: #83D9FE;
+        margin-top: 30px;
+        margin-bottom: 40px;
+        font-family: 'DL Ducklabc';
+        font-weight: bold;
+    }
+    
+    .txt1 {
+        text-align: justify;
+        line-height: 30px;
+        font-size: 21px;
+        font-family: 'DL Ducklabc';
+    
+    }
+
+    .txt1 img {
+        width: 500px;
+        height: 300px;
+    }
+    
+    .txt2 {
+        text-align: justify;
+        line-height: 30px;
+        font-size: 21px;
+        font-family: 'DL Ducklabc';
+        padding-top: 0px;
+    
+    }
+    
+    .maptext {
+        font-family: 'DL Ducklabc';
+        font-weight: bold;
+        padding-top: 50px;
+    }
+    .txtmap {
+       
+       font-size: 15px;
+       font-family: 'DL Ducklabc';
+       font-weight: bold;
+    }
+    
+    .firstline {
+        margin-bottom: 20px;
+    }
+ }
+}
